@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUMI BEAUTY STUDIO — Салон красоты в Майкопе</title>
+    <meta name="description" content="LUMI BEAUTY STUDIO — салон красоты в Майкопе. Маникюр, стрижки, окрашивание, макияж и оформление бровей.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ШАПКА -->
+<header class="header" id="header">
+    <div class="container header-content">
+        <a href="#home" class="logo">LUMI <span>BEAUTY STUDIO</span></a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="navigation" id="navigation">
+            <a href="#home">Главная</a>
+            <a href="#about">О салоне</a>
+            <a href="#services">Услуги</a>
+            <a href="#gallery">Галерея</a>
+            <a href="#team">Мастера</a>
+            <a href="#prices">Цены</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+
+        <a href="#booking" class="header-button">Записаться</a>
+    </div>
+</header>
+
+<!-- ГЛАВНЫЙ ЭКРАН -->
+<section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content reveal">
+        <p class="subtitle">САЛОН КРАСОТЫ В МАЙКОПЕ</p>
+        <h1>Твоя красота —<br>наша забота</h1>
+        <p class="hero-text">
+            Подчеркнём твою естественную красоту,
+            подарим заботу и хорошее настроение.
+        </p>
+        <a href="#booking" class="main-button">Записаться на процедуру</a>
+    </div>
+    <a href="#about" class="scroll-down" aria-label="Прокрутить вниз">
+        <span></span>
+    </a>
+</section>
+
+<!-- О САЛОНЕ -->
+<section class="section" id="about">
+    <div class="container about-content">
+        <div class="about-image reveal">
+            <img src="images/about.jpg"
+                 onerror="this.onerror=null;this.src='https://images.pexels.com/photos/3992874/pexels-photo-3992874.jpeg?auto=compress&cs=tinysrgb&w=900'"
+                 alt="Интерьер салона красоты" loading="lazy">
+        </div>
+
+        <div class="about-text reveal">
+            <p class="subtitle">ДОБРО ПОЖАЛОВАТЬ</p>
+            <h2>О салоне LUMI</h2>
+            <p>
+                LUMI BEAUTY STUDIO — пространство красоты,
+                уюта и заботы о себе.
+            </p>
+            <p>
+                Мы объединяем профессиональный подход,
+                качественные материалы и внимательное отношение
+                к каждому гостю.
+            </p>
+            <p>
+                Наша цель — чтобы после каждого посещения
+                вы чувствовали себя красивее и увереннее.
+            </p>
+            <a href="#services" class="text-link">Наши услуги →</a>
+        </div>
+    </div>
+</section>
+
+<!-- ПРЕИМУЩЕСТВА -->
+<section class="advantages">
+    <div class="container advantages-grid">
+        <div class="advantage reveal">
+            <span>✦</span>
+            <h3>Профессионализм</h3>
+            <p>Опытные мастера и качественная работа.</p>
+        </div>
+
+        <div class="advantage reveal">
+            <span>♡</span>
+            <h3>Индивидуальный подход</h3>
+            <p>Подбираем процедуры с учётом ваших пожеланий.</p>
+        </div>
+
+        <div class="advantage reveal">
+            <span>✧</span>
+            <h3>Комфорт</h3>
+            <p>Уютная атмосфера и внимание к деталям.</p>
+        </div>
+
+        <div class="advantage reveal">
+            <span>❀</span>
+            <h3>Качество</h3>
+            <p>Используем профессиональные материалы.</p>
+        </div>
+    </div>
+</section>
+
+<!-- УСЛУГИ -->
+<section class="section" id="services">
+    <div class="container">
+        <div class="section-heading reveal">
+            <p class="subtitle">ЧТО МЫ ПРЕДЛАГАЕМ</p>
+            <h2>Наши услуги</h2>
+            <p>Всё необходимое для вашей красоты в одном месте</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card reveal">
+                <div class="service-img">
+                    <img src="images/service-manicure.jpg"
+                         onerror="this.onerror=null;this.src='https://images.pexels.com/photos/3997391/pexels-photo-3997391.jpeg?auto=compress&cs=tinysrgb&w=700'"
+                         alt="Маникюр" loading="lazy">
+                </div>
+                <h3>Маникюр и педикюр</h3>
+                <p>Уход за руками и ногами, красивое покрытие и аккуратный дизайн.</p>
+                <a href="#prices">Подробнее →</a>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="service-img">
+                    <img src="images/service-hair.jpg"
+                         onerror="this.onerror=null;this.src='https://images.pexels.com/photos/3993444/pexels-photo-3993444.jpeg?auto=compress&cs=tinysrgb&w=700'"
+                         alt="Парикмахерские услуги" loading="lazy">
+                </div>
+                <h3>Уход за волосами</h3>
+                <p>Стрижки, укладки, окрашивание и уходовые процедуры.</p>
+                <a href="#prices">Подробнее →</a>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="service-img">
+                    <img src="images/service-makeup.jpg"
+                         onerror="this.onerror=null;this.src='https://images.pexels.com/photos/3373716/pexels-photo-3373716.jpeg?auto=compress&cs=tinysrgb&w=700'"
+                         alt="Макияж" loading="lazy">
+                </div>
+                <h3>Макияж</h3>
+                <p>Дневной, вечерний и праздничный макияж для особых случаев.</p>
+                <a href="#prices">Подробнее →</a>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="service-img">
+                    <img src="images/service-brows.jpg"
+                         onerror="this.onerror=null;this.src='https://images.pexels.com/photos/3997989/pexels-photo-3997989.jpeg?auto=compress&cs=tinysrgb&w=700'"
+                         alt="Оформление бровей" loading="lazy">
+                </div>
+                <h3>Брови</h3>
+                <p>Коррекция, окрашивание и ламинирование бровей.</p>
+                <a href="#prices">Подробнее →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- РАЗДЕЛИТЕЛЬ -->
+<section class="quote-section">
+    <div class="container reveal">
+        <p>«Красота начинается с любви к себе»</p>
+        <span>LUMI BEAUTY STUDIO</span>
+    </div>
+</section>
+
+<!-- ГАЛЕРЕЯ -->
+<section class="section" id="gallery">
+    <div class="container">
+        <div class="section-heading reveal">
+            <p class="subtitle">НАША АТМОСФЕРА</p>
+            <h2>Галерея работ</h2>
+            <p>Красота в деталях</p>
+        </div>
+
+        <div class="gallery-grid">
+            <img src="images/gallery-1.jpg"
+                 onerror="this.onerror=null;this.src='https://images.pexels.com/photos/3997391/pexels-photo-3997391.jpeg?auto=compress&cs=tinysrgb&w=700'"
+                 alt="Маникюр" loading="lazy">
+            <img src="images/gallery-2.jpg"
+                 onerror="this.onerror=null;this.src='https://images.pexels.com/photos/3373716/pexels-photo-3373716.jpeg?auto=compress&cs=tinysrgb&w=700'"
+                 alt="Макияж" loading="lazy">
+            <img src="images/gallery-3.jpg"
+                 onerror="this.onerror=null;this.src='https://images.pexels.com/photos/3993444/pexels-photo-3993444.jpeg?auto=compress&cs=tinysrgb&w=700'"
+                 alt="Укладка" loading="lazy">
+            <img src="images/gallery-4.jpg"
+                 onerror="this.onerror=null;this.src='https://images.pexels.com/photos/2533266/pexels-photo-2533266.jpeg?auto=compress&cs=tinysrgb&w=700'"
+                 alt="Косметика" loading="lazy">
+            <img src="images/gallery-5.jpg"
+                 onerror="this.onerror=null;this.src='https://images.pexels.com/photos/2681751/pexels-photo-2681751.jpeg?auto=compress&cs=tinysrgb&w=700'"
+                 alt="Красивый образ" loading="lazy">
+            <img src="images/gallery-6.jpg"
+                 onerror="this.onerror=null;this.src='https://images.pexels.com/photos/3997389/pexels-photo-3997389.jpeg?auto=compress&cs=tinysrgb&w=700'"
+                 alt="Ногтевой сервис" loading="lazy">
+        </div>
+    </div>
+</section>
+
+<!-- МАСТЕРА -->
+<section class="section team-section" id="team">
+    <div class="container">
+        <div class="section-heading reveal">
+            <p class="subtitle">КОМАНДА LUMI</p>
+            <h2>Наши мастера</h2>
+            <p>Люди, которые любят своё дело</p>
+        </div>
+
+        <div class="team-grid">
+            <div class="team-card reveal">
+                <div class="team-img">
+                    <img src="images/team-1.jpg"
+                         onerror="this.onerror=null;this.src='https://images.pexels.com/photos/3764011/pexels-photo-3764011.jpeg?auto=compress&cs=tinysrgb&w=500'"
+                         alt="Анна Миронова" loading="lazy">
+                </div>
+                <h3>Анна Миронова</h3>
+                <p>Мастер ногтевого сервиса</p>
+            </div>
+
+            <div class="team-card reveal">
+                <div class="team-img">
+                    <img src="images/team-2.jpg"
+                         onerror="this.onerror=null;this.src='https://images.pexels.com/photos/3993443/pexels-photo-3993443.jpeg?auto=compress&cs=tinysrgb&w=500'"
+                         alt="Мария Соколова" loading="lazy">
+                </div>
+                <h3>Мария Соколова</h3>
+                <p>Парикмахер-стилист</p>
+            </div>
+
+            <div class="team-card reveal">
+                <div class="team-img">
+                    <img src="images/team-3.jpg"
+                         onerror="this.onerror=null;this.src='https://images.pexels.com/photos/3762453/pexels-photo-3762453.jpeg?auto=compress&cs=tinysrgb&w=500'"
+                         alt="Екатерина Белова" loading="lazy">
+                </div>
+                <h3>Екатерина Белова</h3>
+                <p>Brow-мастер и визажист</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ЦЕНЫ -->
+<section class="section" id="prices">
+    <div class="container">
+        <div class="section-heading reveal">
+            <p class="subtitle">ПРОЗРАЧНЫЕ ЦЕНЫ</p>
+            <h2>Прайс-лист</h2>
+            <p>Выберите подходящую процедуру</p>
+        </div>
+
+        <div class="price-list reveal">
+            <div class="price-item"><span>Женская стрижка</span><strong>800 ₽</strong></div>
+            <div class="price-item"><span>Укладка волос</span><strong>1 000 ₽</strong></div>
+            <div class="price-item"><span>Окрашивание волос</span><strong>от 2 500 ₽</strong></div>
+            <div class="price-item"><span>Маникюр без покрытия</span><strong>900 ₽</strong></div>
+            <div class="price-item"><span>Маникюр с гель-лаком</span><strong>1 500 ₽</strong></div>
+            <div class="price-item"><span>Педикюр</span><strong>1 600 ₽</strong></div>
+            <div class="price-item"><span>Коррекция и окрашивание бровей</span><strong>900 ₽</strong></div>
+            <div class="price-item"><span>Ламинирование бровей</span><strong>1 800 ₽</strong></div>
+            <div class="price-item"><span>Дневной макияж</span><strong>1 800 ₽</strong></div>
+            <div class="price-item"><span>Вечерний макияж</span><strong>2 500 ₽</strong></div>
+        </div>
+
+        <p class="price-note">
+            * Стоимость окрашивания зависит от длины и густоты волос.
+            Цены представлены для учебного проекта.
+        </p>
+    </div>
+</section>
+
+<!-- ЭТАПЫ РАБОТЫ -->
+<section class="advantages">
+    <div class="container">
+        <div class="section-heading reveal">
+            <p class="subtitle">ВСЁ ПРОСТО</p>
+            <h2>Как записаться?</h2>
+        </div>
+
+        <div class="advantages-grid">
+            <div class="advantage reveal">
+                <span>01</span>
+                <h3>Выберите услугу</h3>
+                <p>Определитесь с процедурой.</p>
+            </div>
+
+            <div class="advantage reveal">
+                <span>02</span>
+                <h3>Оставьте заявку</h3>
+                <p>Заполните форму записи на сайте.</p>
+            </div>
+
+            <div class="advantage reveal">
+                <span>03</span>
+                <h3>Подтвердите время</h3>
+                <p>Мы свяжемся с вами.</p>
+            </div>
+
+            <div class="advantage reveal">
+                <span>04</span>
+                <h3>Приходите к нам</h3>
+                <p>Наслаждайтесь заботой и красотой.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ФОРМА ЗАПИСИ -->
+<section class="section booking-section" id="booking">
+    <div class="container">
+        <div class="section-heading reveal">
+            <p class="subtitle">МЫ ЖДЁМ ВАС</p>
+            <h2>Запишитесь к нам</h2>
+            <p>Оставьте заявку, и мы свяжемся с вами</p>
+        </div>
+
+        <form class="booking-form reveal" id="bookingForm" novalidate>
+            <label for="clientName">Ваше имя</label>
+            <input type="text" id="clientName" placeholder="Введите ваше имя" required>
+
+            <label for="clientPhone">Номер телефона</label>
+            <input type="tel" id="clientPhone" placeholder="+7 (___) ___-__-__" required>
+
+            <label for="service">Выберите услугу</label>
+            <select id="service" required>
+                <option value="">Выберите услугу</option>
+                <option>Женская стрижка</option>
+                <option>Укладка волос</option>
+                <option>Окрашивание волос</option>
+                <option>Маникюр без покрытия</option>
+                <option>Маникюр с гель-лаком</option>
+                <option>Педикюр</option>
+                <option>Коррекция и окрашивание бровей</option>
+                <option>Ламинирование бровей</option>
+                <option>Дневной макияж</option>
+                <option>Вечерний макияж</option>
+            </select>
+
+            <label for="bookingDate">Желаемая дата</label>
+            <input type="date" id="bookingDate" required>
+
+            <label for="bookingTime">Желаемое время</label>
+            <select id="bookingTime" required>
+                <option value="">Выберите время</option>
+                <option>09:00</option>
+                <option>10:00</option>
+                <option>11:00</option>
+                <option>12:00</option>
+                <option>13:00</option>
+                <option>14:00</option>
+                <option>15:00</option>
+                <option>16:00</option>
+                <option>17:00</option>
+                <option>18:00</option>
+            </select>
+
+            <button type="submit" class="booking-button">
+                Отправить заявку
+            </button>
+
+            <p id="formMessage" class="form-message"></p>
+        </form>
+    </div>
+</section>
+
+<!-- КОНТАКТЫ -->
+<section class="section" id="contacts">
+    <div class="container">
+        <div class="section-heading reveal">
+            <p class="subtitle">БУДЕМ РАДЫ ВАС ВИДЕТЬ</p>
+            <h2>Контакты</h2>
+        </div>
+
+        <div class="contact-grid reveal">
+            <div class="contact-card">
+                <span>📍</span>
+                <h3>Адрес</h3>
+                <p>г. Майкоп, ул. Краснооктябрьская, 12</p>
+            </div>
+            <div class="contact-card">
+                <span>📞</span>
+                <h3>Телефон</h3>
+                <p><a href="tel:+79618521858">8 (961) 852-18-58</a></p>
+            </div>
+            <div class="contact-card">
+                <span>🕐</span>
+                <h3>Время работы</h3>
+                <p>Ежедневно с 09:00 до 19:00</p>
+            </div>
+        </div>
+
+        <div class="social-links reveal">
+            <a href="https://vk.com/" target="_blank" class="social-link vk">ВКонтакте</a>
+            <a href="https://t.me/" target="_blank" class="social-link tg">Telegram</a>
+            <a href="https://www.instagram.com/" target="_blank" class="social-link ig">Instagram</a>
+        </div>
+
+        <div class="map-wrapper reveal">
+            <iframe
+                src="https://maps.google.com/maps?q=Краснооктябрьская%2012%20Майкоп&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                width="100%"
+                height="350"
+                style="border:0;"
+                loading="lazy"
+                title="Карта проезда к салону">
+            </iframe>
+        </div>
+    </div>
+</section>
+
+<!-- ПОДВАЛ -->
+<footer class="footer">
+    <div class="container footer-content">
+        <a href="#home" class="logo footer-logo">LUMI <span>BEAUTY STUDIO</span></a>
+        <p>Красота начинается с любви к себе</p>
+        <p>© 2026 LUMI BEAUTY STUDIO. Все права защищены.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
